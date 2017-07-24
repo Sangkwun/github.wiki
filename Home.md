@@ -1,4 +1,5 @@
 sample wiki
 
-#hello
+# hello
+this is home page
 
